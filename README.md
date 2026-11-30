@@ -40,6 +40,7 @@ Learning](https://en.wikipedia.org/wiki/Active_learning_(machine_learning)).
 | [FRIL](#fril)                                                   | Java   | :white_check_mark: | :white_check_mark: |        :x:         |      :grey_question:      |     :white_check_mark:      |          :x:          |
 | [FuzzyMatcher](#fuzzymatcher)                                   | Python |        :x:         | :white_check_mark: |        :x:         |            :x:            |     :white_check_mark:      |          :x:          |
 | [hlink](#hlink)                                                 | PySpark|        :x:         | :white_check_mark: |  :grey_question:   |            :x:            |            :x:              |          :x:          |
+| [ismatch](#ismatch)                                             | Python |        :x:         | :white_check_mark: | :white_check_mark: |            :x:            |            :x:              |          :x:          |
 | [JedAI](#jedai)                                                 | Java   | :white_check_mark: | :white_check_mark: |  :grey_question:   |    :white_check_mark:     |       :grey_question:       |    :grey_question:    |
 | [PRIL](#pril)                                                   | SQL    |        :x:         | :white_check_mark: |  :grey_question:   |      :grey_question:      |       :grey_question:       |    :grey_question:    |
 | [Python Record Linkage Toolkit](#python-record-linkage-toolkit) | Python |        :x:         | :white_check_mark: | :white_check_mark: |    :white_check_mark:     |     :white_check_mark:      |          :x:          |
@@ -186,6 +187,18 @@ A Python package designed to link two datasets. The primary use case was for lin
 | Downloads per month | ![PyPI - Downloads](https://img.shields.io/pypi/dm/hlink) |
 | GitHub stars | [![GitHub stars](https://img.shields.io/github/stars/ipums/hlink?style=social&label=Star)](https://github.com/ipums/hlink) |
 
+
+#### [ismatch](https://github.com/RealAoss/ismatch)
+
+A rule-based Python library for matching Arabic personal names across spellings and scripts (Arabic, Latin transliterations, Arabizi and experimental Hebrew), e.g. محمد = Mohammed = Muhammad. It handles particles (al-, bin, abu), compound "Abd" names and reordered or missing middle names, explains each decision, and provides a search index and a deduplication function. No training data or dependencies. Sister libraries by the same author cover East Slavic personal names ([samename](https://github.com/RealAoss/samename)) and company names ([tradename](https://github.com/RealAoss/tradename)).
+
+|  |  |
+|---|---| 
+| License | ![PyPI - License](https://img.shields.io/pypi/l/ismatch) |
+| Language | ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/ismatch) | 
+| Latest release | [![PyPI](https://img.shields.io/pypi/v/ismatch.svg)](https://pypi.python.org/pypi/ismatch/) |
+| Downloads per month | ![PyPI - Downloads](https://img.shields.io/pypi/dm/ismatch) |
+| GitHub stars | [![GitHub stars](https://img.shields.io/github/stars/RealAoss/ismatch?style=social&label=Star)](https://github.com/RealAoss/ismatch) |
 
 #### [JedAI](http://jedai.scify.org/) 
 
